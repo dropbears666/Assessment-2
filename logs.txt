@@ -1,0 +1,102 @@
+18/11/2026 15:53:59 - Testing the logging function
+18/11/2026 15:54:35 - Testing the logging function
+18/11/2026 17:02:02 - Testing the logging function
+18/11/2026 17:08:04 - Testing the logging function
+18/11/2026 17:14:04 - Testing the logging function
+18/11/2026 17:28:39 - Testing the logging function
+18/11/2026 17:34:25 - Testing the logging function
+18/11/2026 17:35:18 - Testing the logging function
+18/11/2026 17:36:34 - Testing all functions
+18/11/2026 17:37:12 - Testing the logging function
+18/11/2026 17:38:37 - Testing the connection to server
+
+
+19/11/2026 14:09:58 - Testing all functions
+19/11/2026 14:36:58 - Testing all functions
+19/11/2026 15:08:24 - Installed Active Directory Domain Services
+19/11/2026 15:38:32 - Testing the logging function
+19/11/2026 15:39:52 - Testing the logging function
+19/11/2026 15:40:01 - Testing the connection to server
+19/11/2026 15:40:30 - Testing all functions
+19/11/2026 16:07:51 - Created domain users from CSV file
+
+
+21/11/2026 19:55:04 - Tested joining a computer to the domain
+21/11/2026 20:23:45 - Tested joining a computer to the domain
+21/11/2026 22:30:35 - Configured and checked DHCP service
+
+
+24/11/2026 22:50:44 - Tested joining a computer to the domain
+24/11/2026 22:54:13 - Tested joining a computer to the domain
+24/11/2026 23:41:02 - Checked the top ten System errors
+24/11/2026 23:48:51 - Checked the top ten System errors
+
+
+25/11/2026 17:05:34 - Checked the top ten System errors
+25/11/2026 17:24:02 - Checked the top ten System errors
+25/11/2026 21:17:21 - Scheduled daily Disk Cleanup task
+
+
+26/11/2026 14:20:26 - Mapped the shared drive as S:
+26/11/2026 14:24:03 - Mapped the shared drive as S:
+26/11/2026 14:25:35 - Mapped the shared drive as S:
+26/11/2026 14:26:19 - Mapped the shared drive as S:
+26/11/2026 14:26:54 - Mapped the shared drive as S:
+26/11/2026 14:28:41 - Tested joining a computer to the domain
+26/11/2026 14:47:33 - Tested joining a computer to the domain
+26/11/2026 14:52:54 - Tested joining a computer to the domain
+26/11/2026 14:54:33 - Tested joining a computer to the domain
+26/11/2026 14:57:44 - Tested joining a computer to the domain
+26/11/2026 15:06:09 - Tested joining a computer to the domain
+
+
+
+
+27/11/2026 13:02:24 - Tested joining a computer to the domain
+27/11/2026 13:04:41 - Tested joining a computer to the domain
+27/11/2026 14:26:06 - SUCCESS - Testing the connection to server
+27/11/2026 14:26:27 - SUCCESS - Testing the logging function
+27/11/2026 14:30:54 - SUCCESS - Checked Domain Controller status - Server1 is already a Domain Controller
+27/11/2026 14:45:48 - SUCCESS - Connected to computer server1
+27/11/2026 14:45:53 - SUCCESS - Server connection test successful on Server1
+27/11/2026 14:45:53 - SUCCESS - Testing the connection to server
+27/11/2026 14:46:08 - SUCCESS - Connected to computer server1
+27/11/2026 14:46:09 - SUCCESS - Testing the logging function
+27/11/2026 14:46:32 - SUCCESS - Connected to computer server1
+27/11/2026 14:46:39 - SUCCESS - Started Domain Controller promotion check
+27/11/2026 14:46:44 - SUCCESS - Server1 is already a Domain Controller
+27/11/2026 14:47:02 - SUCCESS - Connected to computer server1
+27/11/2026 14:47:05 - SUCCESS - Organisational Unit already exists: ICTNWK428_Users
+27/11/2026 14:47:05 - SUCCESS - Organisational Unit already exists: ICTNWK428_Users
+27/11/2026 14:47:05 - SUCCESS - Organisational Unit already exists: ICTNWK428_Staff
+27/11/2026 14:47:28 - SUCCESS - Connected to computer server1
+27/11/2026 14:47:37 - SUCCESS - User already exists: jsmith
+27/11/2026 14:47:37 - SUCCESS - User already exists: agarcia
+27/11/2026 14:47:37 - SUCCESS - User already exists: brownm
+27/11/2026 14:47:37 - SUCCESS - Created domain users from CSV file
+27/11/2026 14:48:39 - SUCCESS - Connected to computer server1
+27/11/2026 14:49:15 - ERROR - Domain join failed for 10.1.1.10 : Connecting to remote server 10.1.1.10 failed with the following error message : The WSMan service could not launch a host process to process the given request.  Make sure the WSMan provider host server and proxy are properly registered. For more information, see the about_Remote_Troubleshooting Help topic.
+27/11/2026 14:49:15 - SUCCESS - Tested joining a computer to the domain
+27/11/2026 14:49:34 - SUCCESS - Connected to computer server1
+27/11/2026 14:49:51 - ERROR - Domain join failed for 10.1.1.10 : Cannot add computer 'W11Testing' to domain 'BMmicksandmacks.local' because it is already in that domain.
+27/11/2026 14:49:52 - SUCCESS - Tested joining a computer to the domain
+27/11/2026 14:50:09 - SUCCESS - Connected to computer server1
+27/11/2026 14:50:12 - SUCCESS - DHCP Server role was already installed
+27/11/2026 14:50:13 - SUCCESS - DHCP scope 10.1.1.0 already existed and was checked/updated
+27/11/2026 14:50:13 - SUCCESS - DHCP Server1 was already authorised in Active Directory
+27/11/2026 14:50:13 - SUCCESS - DHCP configuration completed and checked
+27/11/2026 14:50:13 - SUCCESS - Configured and checked DHCP service
+27/11/2026 14:50:33 - SUCCESS - Connected to computer server1
+27/11/2026 14:50:54 - SUCCESS - Retrieved System error events from 10.1.1.10
+27/11/2026 14:50:55 - SUCCESS - Checked the top ten System errors
+27/11/2026 14:52:52 - SUCCESS - Connected to computer server1
+27/11/2026 14:52:58 - SUCCESS - Daily Disk Cleanup task registered successfully. Target: localhost
+27/11/2026 14:52:58 - SUCCESS - Scheduled daily Disk Cleanup task
+27/11/2026 14:53:13 - SUCCESS - Connected to computer server1
+27/11/2026 14:53:15 - SUCCESS - Drive S: was already mapped to \\Server1\mickandmacks_share
+27/11/2026 14:53:15 - SUCCESS - Mapped the shared drive as S:
+
+
+
+
+
